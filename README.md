@@ -19,6 +19,3 @@ Repositori resmi distribusi APK dan aset SDK untuk **IskakINO-Droid** — IDE Ar
 - **USB Serial Monitor & Serial Plotter**: Pemantauan serial waktu nyata (*baud rate*, *timestamp*, *auto-scroll*, *line ending*, salin/bagikan log) serta grafik **Serial Plotter** hingga 6 channel.
 - **Console Output & In-App Update**: Panel konsol *draggable* (salin/bagikan log) dan pembaruan aplikasi otomatis melalui halaman rilis ini.
 
-## Kode Sumber
-
-Repositori pengembangan utama: [iskakfatoni/IskakINO-DROID](https://github.com/iskakfatoni/IskakINO-DROID)
