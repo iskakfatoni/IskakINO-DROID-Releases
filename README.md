@@ -19,3 +19,19 @@ Repositori resmi distribusi APK dan aset SDK untuk **IskakINO-Droid** — IDE Ar
 - **USB Serial Monitor & Serial Plotter**: Pemantauan serial waktu nyata (*baud rate*, *timestamp*, *auto-scroll*, *line ending*, salin/bagikan log) serta grafik **Serial Plotter** hingga 6 channel.
 - **Console Output & In-App Update**: Panel konsol *draggable* (salin/bagikan log) dan pembaruan aplikasi otomatis melalui halaman rilis ini.
 
+## Donasi & Lisensi Supporter (QRIS)
+
+**IskakINO-Droid** didistribusikan dengan model **Donationware** — seluruh fitur IDE dapat digunakan secara **gratis tanpa batasan**.
+
+Jika aplikasi ini membantu proyek Arduino atau ESP32 Anda, Anda dapat mendukung pengembangan secara sukarela melalui **QRIS** berikut (mendukung **GoPay, DANA, OVO, ShopeePay, LinkAja, dan Mobile Banking**):
+
+- **Merchant**: NISNAS COMPUTER
+- **NMID**: ID1024321674151
+
+<p align="center">
+  <img src="assets/qris_nisnas_computer.png" alt="QRIS Donasi IskakINO-Droid - NISNAS COMPUTER" width="320" />
+</p>
+
+### Aktivasi Lisensi Supporter
+1. Simpan bukti transfer QRIS dan catat **Support ID** dari menu aplikasi (**Drawer → APLIKASI → Donasi & Lisensi**).
+2. Setelah menerima **License Key** (ISINO1-...), tempelkan pada kolom aktivasi di menu **Donasi & Lisensi** agar status berubah menjadi **Supporter Aktif** secara *offline* dan pengingat donasi berhenti permanen.
