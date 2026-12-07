@@ -1,47 +1,24 @@
-# IskakINO-Droid
+# IskakINO-Droid Releases
 
-Lingkungan pengembangan terpadu (IDE) berbasis Android untuk mikrokontroler **Arduino (AVR)** dan **ESP32** dengan dukungan kompilasi langsung di perangkat (*on-device*) serta pengunggahan firmware melalui **USB OTG**.
+Repositori resmi distribusi APK dan aset SDK untuk **IskakINO-Droid** — IDE Arduino (AVR) & ESP32 berbasis Android dengan kompilasi langsung di perangkat (*on-device*) dan pengunggahan firmware melalui **USB OTG**.
 
-## Fitur Utama
+## Unduhan Terbaru (`v1.0.0`)
 
-- **Editor Kode C++ / INO**
-  - Pewarnaan sintaks C++/Arduino, penomoran baris, serta dukungan proyek multi-berkas (`.ino`, `.cpp`, `.c`, `.h`, `.hpp`).
-  - Dilengkapi **Quick Symbol Bar**, riwayat **Undo / Redo**, dan fitur **Find & Replace** dengan indikator posisi kursor.
-- **Sketch Manager & Pembaca Example Library**
-  - Pengelolaan proyek sketch: membuat sketch baru, membuka, mengubah nama, menggandakan, menghapus, mengimpor (`.zip` / `.ino`), serta mengekspor sketch ke format `.zip`.
-  - Pengelolaan berkas di dalam sketch aktif (tambah, ubah nama, dan hapus berkas).
-  - Pemindaian dan pembacaan contoh kode (*Library Examples*) dari direktori `examples/` pada library yang terpasang, lengkap dengan pratinjau kode (*read-only*) dan opsi menyalin langsung ke workspace.
-- **Library Manager**
-  - Pencarian library Arduino menggunakan indeks bawaan maupun pembaruan indeks secara daring.
-  - Instalasi library dari tautan URL atau berkas `.zip` lokal, serta penghapusan library terpasang.
-- **Kompilasi Native AVR & ESP32**
-  - Kompilasi native ARM64 langsung di perangkat Android menggunakan toolchain AVR (`avr-gcc` / `avr-g++`) dan ESP32 (`xtensa-esp-elf-gcc` / `g++`).
-  - Mendukung pengunduhan ESP32 SDK maupun instalasi SDK luring melalui berkas `.zip`.
-- **Manajemen Board & Port USB OTG**
-  - Dukungan profil board Arduino (Uno, Nano, Mega) dan ESP32 (Dev Module, ESP32-S3).
-  - Deteksi perangkat USB OTG secara otomatis (*hotplug* dan identifikasi *VID/PID* untuk chip CP210x, CH340/CH9102/CH343, FTDI, Prolific, serta Espressif Native USB).
-- **USB OTG Flasher**
-  - Pengunggahan firmware langsung melalui USB OTG menggunakan protokol **STK500** (AVR) dan **esptool ROM Bootloader** (ESP32), serta opsi *flash* berkas `.hex` / `.bin` lokal.
-- **USB Serial Monitor & Serial Plotter**
-  - Pemantauan komunikasi serial waktu nyata dengan pengaturan *baud rate*, *line buffering*, penanda waktu (*timestamp*), *auto-scroll*, pilihan *line ending* (`NL+CR`, `NL`, `CR`, `None`), serta fitur salin dan bagikan log.
-  - Mode **Serial Plotter** untuk memvisualisasikan grafik data numerik multi-channel (hingga 6 channel) secara langsung.
-- **Console Output & Pembaruan Aplikasi**
-  - Panel konsol yang dapat disesuaikan tingginya (*draggable*) disertai tombol **Copy** dan **Share** untuk membagikan log kompilasi/unggah ke aplikasi lain.
-  - Pemeriksaan dan pemasangan pembaruan aplikasi melalui GitHub Releases.
+- **APK Android**: [IskakINO-DROID.v1.0.0.apk](https://github.com/iskakfatoni/IskakINO-DROID-Releases/releases/download/v1.0.0/IskakINO-DROID.v1.0.0.apk)
+- **ESP32 SDK (Luring)**: [esp32_sdk.zip](https://github.com/iskakfatoni/IskakINO-DROID-Releases/releases/download/v1.0.0/esp32_sdk.zip)
+- **Halaman Rilis**: [Releases v1.0.0](https://github.com/iskakfatoni/IskakINO-DROID-Releases/releases/tag/v1.0.0)
 
-## Struktur Proyek
+## Daftar Fitur Versi Awal (`v1.0.0`)
 
-```text
-app/src/main/java/com/iskakfatoni/iskakino_droid/
-├── compiler/   # Layanan kompilasi native AVR & ESP32 serta manajemen SDK
-├── data/       # Pengelolaan workspace sketch, library, profil board, dan pembaruan aplikasi
-├── flasher/    # Implementasi protokol flashing AVR STK500, ESP32 esptool, dan parser HEX/ELF
-├── hardware/   # Manajemen koneksi dan driver USB OTG serial
-└── ui/         # Antarmuka Jetpack Compose (Editor, Sketch Manager, Library Manager, Serial Monitor/Plotter, Console)
-```
+- **Editor Kode C++ / INO**: Pewarnaan sintaks C++/Arduino, penomoran baris, proyek multi-berkas (`.ino`, `.cpp`, `.c`, `.h`, `.hpp`), *Quick Symbol Bar*, *Undo/Redo*, dan *Find & Replace*.
+- **Sketch Manager & Library Examples**: Buat, buka, ubah nama, gandakan, hapus, impor/ekspor `.zip` & `.ino`, serta telusuri contoh kode dari library terpasang.
+- **Library Manager**: Pencarian library dari indeks bawaan/daring serta instalasi library via URL atau berkas `.zip` lokal.
+- **Kompilasi Native AVR & ESP32**: Kompilasi langsung di perangkat Android ARM64 menggunakan `avr-gcc`/`g++` dan `xtensa-esp-elf-gcc`/`g++` (mendukung unduhan maupun instalasi `esp32_sdk.zip` luring).
+- **Manajemen Board & Port USB OTG**: Profil board Arduino (Uno, Nano, Mega) dan ESP32 (Dev Module, ESP32-S3) dengan deteksi *hotplug* (CP210x, CH340/CH9102/CH343, FTDI, Prolific, Espressif Native USB).
+- **USB OTG Flasher**: Pengunggahan firmware melalui USB OTG (protokol STK500 & esptool ROM Bootloader) serta *flash* file `.hex`/`.bin` lokal.
+- **USB Serial Monitor & Serial Plotter**: Pemantauan serial waktu nyata (*baud rate*, *timestamp*, *auto-scroll*, *line ending*, salin/bagikan log) serta grafik **Serial Plotter** hingga 6 channel.
+- **Console Output & In-App Update**: Panel konsol *draggable* (salin/bagikan log) dan pembaruan aplikasi otomatis melalui halaman rilis ini.
 
-## Ketentuan Pengembangan
+## Kode Sumber
 
-Lihat [PROJECT_RULES.md](PROJECT_RULES.md) untuk pedoman lengkap alur kerja dan versi rilis:
-- Perubahan kode di-commit dan di-push ke cabang `main` secara berkala tanpa membuat GitHub Release secara otomatis.
-- Pembuatan GitHub Release beserta aset APK hanya dilakukan apabila diminta secara eksplisit oleh pengguna.
+Repositori pengembangan utama: [iskakfatoni/IskakINO-DROID](https://github.com/iskakfatoni/IskakINO-DROID)
