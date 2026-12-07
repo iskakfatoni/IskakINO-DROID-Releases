@@ -33,5 +33,6 @@ Jika aplikasi ini membantu proyek Arduino atau ESP32 Anda, Anda dapat mendukung 
 </p>
 
 ### Aktivasi Lisensi Supporter
-1. Simpan bukti transfer QRIS dan catat **Support ID** dari menu aplikasi (**Drawer → APLIKASI → Donasi & Lisensi**).
-2. Setelah menerima **License Key** (ISINO1-...), tempelkan pada kolom aktivasi di menu **Donasi & Lisensi** agar status berubah menjadi **Supporter Aktif** secara *offline* dan pengingat donasi berhenti permanen.
+1. Lakukan pembayaran via QRIS di atas lalu buka menu **Drawer → APLIKASI → Donasi & Lisensi** di aplikasi.
+2. Unggah *screenshot* bukti transfer pada bagian **Konfirmasi Donasi & Ambil Lisensi** langsung dari dalam aplikasi (atau masukkan **License Key** secara manual).
+3. Setelah donasi diverifikasi, tekan **Cek Status** di menu yang sama untuk mengaktifkan status **Supporter Aktif** secara otomatis.
